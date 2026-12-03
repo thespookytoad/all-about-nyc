@@ -1,1 +1,20 @@
-# all-about-nyc
+# The Datasets
+
+**Transportation**
+* mta: Subway stops by line, division, structure type, borough, and stop label.
+* subway: Subway rider survey, including lines often used, frequency of use, satisfaction, and boroughs.
+
+**Parks**
+* parks: New York City parks by percentage of park that is active vs passive, type of park, borough.
+* signage: New York City parks by borough, sign status, park type, sign mounting surface.
+* historic: Historic districts in New York City designated by the Landmarks Preservation Commission.
+* monuments: List of permanent public monuments that are maintained by NYC Parks.
+
+**Theater**
+* bway: Broadway seasons from 1980 to 2026 by grosses, attendance numbers, playing weeks, and new productions.
+* bwaydetail: A more in-depth look at the 2020 to 2026 Broadway seasons. Includes playing weeks, attendance, grosses, admission costs, and productions by type.
+* longrunning: The top 50 longest running shows on Broadway.
+
+**Other**
+* votes: Voter turnout by geo level, election, and year. Includes amount of people who voted, didn't vote, and were not eligible to vote.
+* attendance: New York City school attendance by borough, district, school, grade, and demographic. Includes total days, days present, days absent, and attendance percentage.
