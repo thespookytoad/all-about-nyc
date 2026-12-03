@@ -14,6 +14,21 @@ from functions import *
 from datasets import *
 from requirements import *
 
+# Import functions as functions
+import functions
+
+functions.subway = subway
+functions.mta = mta
+functions.parks = parks
+functions.signage = signage
+functions.historic = historic
+functions.monuments = monuments
+functions.bway = bway
+functions.bwaydetail = bwaydetail
+functions.longrunning = longrunning
+functions.attendance = attendance
+functions.votes = votes
+
 # Data viz creation
 def data_viz_create():
   dataviz = input("What kind of data visualization would you like to create?\nOptions: Bar, Box, Heatmap, Histogram, Line, 3D Line, Pie, Scatter, 3D Scatter\n")
