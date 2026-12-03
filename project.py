@@ -9,14 +9,13 @@ import plotly.graph_objects as go
 from ipywidgets import interact, interactive, fixed, interact_manual
 import ipywidgets as widgets
 
-# Import functions and datasets
+# Import data
 from functions import *
 from datasets import *
 from requirements import *
 
-# Import functions as functions
+# Import functions
 import functions
-
 functions.subway = subway
 functions.mta = mta
 functions.parks = parks
