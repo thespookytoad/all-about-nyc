@@ -22,9 +22,7 @@ This file includes functions that read datasets and create data visualizations b
 * attendance: New York City school attendance by borough, district, school, grade, and demographic. Includes total days, days present, days absent, and attendance percentage.
 
 # Colab Notebook
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d644FlDrei0NYLWDDXxiOdHp8_Nm0o5h?usp=sharing)
-
-Or copy this code into a Colab Notebook:
+Copy this code into a Colab Notebook:
 
 ```python
 !git clone https://github.com/thespookytoad/all-about-nyc
@@ -33,3 +31,6 @@ Or copy this code into a Colab Notebook:
 from project import *
 data_viz_create()
 ```
+
+or click the link!
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d644FlDrei0NYLWDDXxiOdHp8_Nm0o5h?usp=sharing)
