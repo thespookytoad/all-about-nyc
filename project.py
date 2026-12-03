@@ -1,14 +1,3 @@
-# Import libraries
-import numpy as np
-import pandas as pd
-import matplotlib.pyplot as plt
-import seaborn as sns
-import xarray as xr
-import plotly.express as px
-import plotly.graph_objects as go
-from ipywidgets import interact, interactive, fixed, interact_manual
-import ipywidgets as widgets
-
 # Import functions and datasets
 from functions import *
 from datasets import *
@@ -16,6 +5,17 @@ from datasets import *
 # Data viz creation
 def data_viz_create():
   dataviz = input("What kind of data visualization would you like to create?\nOptions: Bar, Box, Heatmap, Histogram, Line, 3D Line, Pie, Scatter, 3D Scatter\n")
+
+  # Import libraries
+  import numpy as np
+  import pandas as pd
+  import matplotlib.pyplot as plt
+  import seaborn as sns
+  import xarray as xr
+  import plotly.express as px
+  import plotly.graph_objects as go
+  from ipywidgets import interact, interactive, fixed, interact_manual
+  import ipywidgets as widgets
   
   if dataviz == "Bar":
     bar()
