@@ -19,7 +19,6 @@ def data_viz_create():
   dataviz = input("What kind of data visualization would you like to create?\nOptions: Bar, Box, Heatmap, Histogram, Line, 3D Line, Pie, Scatter, 3D Scatter\n")
   
   if dataviz == "Bar":
-    import seaborn as sns
     bar()
   elif dataviz == "Box":
     box()
