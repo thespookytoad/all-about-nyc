@@ -23,3 +23,13 @@ This file includes functions that read datasets and create data visualizations b
 
 # Colab Notebook
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d644FlDrei0NYLWDDXxiOdHp8_Nm0o5h?usp=sharing)
+
+Or copy this code into a Colab Notebook:
+
+```python
+!git clone https://github.com/thespookytoad/all-about-nyc
+%cd all-about-nyc
+!pip install -r requirements.txt
+from project import *
+data_viz_create()
+```
