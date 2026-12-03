@@ -1,3 +1,14 @@
+# Import libraries
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import xarray as xr
+import plotly.express as px
+import plotly.graph_objects as go
+from ipywidgets import interact, interactive, fixed, interact_manual
+import ipywidgets as widgets
+
 def bar():
   dataset = input("Which dataset will you use for the bar graph?\nOptions: subway, bway, longrunning, bwaydetail, historic\n")
 
