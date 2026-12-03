@@ -30,9 +30,6 @@ monuments = pd.read_csv('/content/drive/MyDrive/coding/Final Project/CSVs/NYC_Pa
 bway['Season'] = bway['Season'].astype(str)
 bway = bway.sort_values('Season', ascending=True).reset_index(drop=True)
 
-# Check range
-print("Bway season range:", bway['Season'].min(), "to", bway['Season'].max())
-
 # Clean and convert Gross and Attendance columns to numeric types
 bway['Gross (by millions)'] = (
     bway['Gross (by millions)']
