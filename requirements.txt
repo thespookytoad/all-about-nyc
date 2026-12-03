@@ -1,3 +1,5 @@
 # Libraries required
 
-ColabTurtlePlus
+numpy
+plotly
+seaborn
