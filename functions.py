@@ -1,4 +1,5 @@
 def bar():
+  import seaborn as sns
   dataset = input("Which dataset will you use for the bar graph?\nOptions: subway, bway, longrunning, bwaydetail, historic\n")
 
   if dataset == "subway":
@@ -60,6 +61,7 @@ def bar():
     sns.displot(historic, y="Borough")
 
 def box():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for a pie chart?\nOptions: attendance, votes\n")
 
   if dataset == 'votes':
@@ -75,6 +77,7 @@ def box():
     fig.show()
 
 def dline():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for the 3D line graph?\nOptions: bwaydetail, bway\n")
 
   if dataset == "bwaydetail":
@@ -87,6 +90,7 @@ def dline():
     fig.show()
 
 def pie():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for a pie chart?\nOptions: mta, subway, signage, parks, longrunning, historic, monuments\n")
 
   if dataset == 'subway':
@@ -214,6 +218,7 @@ def pie():
     fig.show()
 
 def line():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for the line graph?\nOptions: bway, bwaydetail\n")
 
   if dataset == "bway":
@@ -230,6 +235,7 @@ def line():
     fig.show()
 
 def dscatter():
+  import plotly.express as px
   dataset = input("Pick a dataset for the 3D scatter plot.\nOptions: parks, mta, subway, longrunning\n")
 
   if dataset == "parks":
@@ -261,6 +267,7 @@ def dscatter():
     fig.show()
 
 def heatmap():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for the heatmap?\nOptions: parks, bway, bwaydetail\n")
   marg = input("How would you like to display data in the margins? Type 'histogram' or 'box'.\n")
 
@@ -281,6 +288,7 @@ def heatmap():
     fig.show()
 
 def hist():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for a histogram?\nOptions: bway, mta, subway, signage\n")
 
   if dataset == 'mta':
@@ -316,6 +324,7 @@ def hist():
     fig.show()
 
 def scatter():
+  import plotly.express as px
   dataset = input("Which dataset do you want to use for a scatter plot?\nOptions: bway, votes, parks\n")
 
   if dataset == 'bway':
