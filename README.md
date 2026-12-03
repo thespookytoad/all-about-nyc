@@ -1,5 +1,7 @@
-# The Datasets
+# Data Visualization
+This file includes functions that read datasets and create data visualizations based on user input. Below are short descriptions of each dataset and a link to the Colab notebook so you can try it yourself!
 
+# The Datasets
 **Transportation**
 * mta: Subway stops by line, division, structure type, borough, and stop label.
 * subway: Subway rider survey, including lines often used, frequency of use, satisfaction, and boroughs.
@@ -20,5 +22,4 @@
 * attendance: New York City school attendance by borough, district, school, grade, and demographic. Includes total days, days present, days absent, and attendance percentage.
 
 # Colab Notebook
-
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d644FlDrei0NYLWDDXxiOdHp8_Nm0o5h?usp=sharing)
