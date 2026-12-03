@@ -1,3 +1,14 @@
+# Import libraries
+import numpy as np
+import pandas as pd
+import matplotlib.pyplot as plt
+import seaborn as sns
+import xarray as xr
+import plotly.express as px
+import plotly.graph_objects as go
+from ipywidgets import interact, interactive, fixed, interact_manual
+import ipywidgets as widgets
+
 # Import datasets
 bway = pd.read_csv('/content/drive/MyDrive/coding/Final Project/CSVs/Broadway shows from the 1980-81 season to the present - Sheet1.csv')
 mta = pd.read_csv('/content/drive/MyDrive/coding/Final Project/CSVs/MTA_Subway_Stations_20261128.csv')
