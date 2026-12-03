@@ -9,6 +9,8 @@ import plotly.graph_objects as go
 from ipywidgets import interact, interactive, fixed, interact_manual
 import ipywidgets as widgets
 
+from datasets import *
+
 def bar():
   dataset = input("Which dataset will you use for the bar graph?\nOptions: subway, bway, longrunning, bwaydetail, historic\n")
 
