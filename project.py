@@ -13,10 +13,6 @@ import ipywidgets as widgets
 from functions import *
 from datasets import *
 
-# Mount drive
-from google.colab import drive
-drive.mount('/content/drive')
-
 # Data viz creation
 def data_viz_create():
   dataviz = input("What kind of data visualization would you like to create?\nOptions: Bar, Box, Heatmap, Histogram, Line, 3D Line, Pie, Scatter, 3D Scatter\n")
