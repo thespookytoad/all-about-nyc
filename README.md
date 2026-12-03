@@ -32,5 +32,6 @@ from project import *
 data_viz_create()
 ```
 
-or click the link!
+Or click the link!
+
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1d644FlDrei0NYLWDDXxiOdHp8_Nm0o5h?usp=sharing)
