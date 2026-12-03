@@ -12,6 +12,7 @@ import ipywidgets as widgets
 # Import functions and datasets
 from functions import *
 from datasets import *
+from requirements import *
 
 # Data viz creation
 def data_viz_create():
