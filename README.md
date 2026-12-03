@@ -18,3 +18,6 @@
 **Other**
 * votes: Voter turnout by geo level, election, and year. Includes amount of people who voted, didn't vote, and were not eligible to vote.
 * attendance: New York City school attendance by borough, district, school, grade, and demographic. Includes total days, days present, days absent, and attendance percentage.
+
+**Colab**
+https://colab.research.google.com/drive/1d644FlDrei0NYLWDDXxiOdHp8_Nm0o5h?usp=sharing
