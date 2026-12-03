@@ -9,9 +9,32 @@ import plotly.graph_objects as go
 from ipywidgets import interact, interactive, fixed, interact_manual
 import ipywidgets as widgets
 
-# Import functions
+# Import functions and datasets
 from functions import *
+from datasets import *
 
 # Mount drive
 from google.colab import drive
 drive.mount('/content/drive')
+
+# Data viz creation
+dataviz = input("What kind of data visualization would you like to create?\nOptions: Bar, Box, Heatmap, Histogram, Line, 3D Line, Pie, Scatter, 3D Scatter\n")
+
+if dataviz == "Bar":
+  bar()
+elif dataviz == "Box":
+  box()
+elif dataviz == "3D Line":
+  dline()
+elif dataviz == "Pie":
+  pie()
+elif dataviz == "Line":
+  line()
+elif dataviz == "3D Scatter":
+  dscatter()
+elif dataviz == "Heatmap":
+  heatmap()
+elif dataviz == "Histogram":
+  hist()
+elif dataviz == "Scatter":
+  scatter()
