@@ -21,6 +21,17 @@ This file includes functions that read datasets and create data visualizations b
 * votes: Voter turnout by geo level, election, and year. Includes amount of people who voted, didn't vote, and were not eligible to vote.
 * attendance: New York City school attendance by borough, district, school, grade, and demographic. Includes total days, days present, days absent, and attendance percentage.
 
+# Visualizations
+* Bar graph
+* Box plot
+* Heatmap
+* Histogram
+* Line graph
+* 3D line graph
+* Pie chart
+* Scatter plot
+* 3D scatter plot
+
 # Colab Notebook
 Copy this code into a Colab Notebook:
 
