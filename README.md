@@ -48,4 +48,7 @@ Or click the link!
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/thespookytoad/all-about-nyc/blob/main/AllAboutNYC_GitHub.ipynb)
 
 # CSV Files
-Download: https://drive.google.com/file/d/1-5zRw3--aCA08wGPY6hJ5y-AFmHT4Sug/view?usp=sharing
+I ran into some issues trying to make the CSV files available when this is shared. So, for now, if you download them (via one of the links below) to your drive and save them into folders matching the paths in datasets.py, it will work! (I spent a few hours trying to fix this and eventually needed to move on. Will come back to it in the future!)
+
+ZIP file: https://drive.google.com/file/d/1-5zRw3--aCA08wGPY6hJ5y-AFmHT4Sug/view?usp=sharing
+Github link: https://github.com/thespookytoad/nyc_csv_files
