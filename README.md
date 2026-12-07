@@ -55,3 +55,6 @@ ZIP file: https://drive.google.com/file/d/1-5zRw3--aCA08wGPY6hJ5y-AFmHT4Sug/view
 Github link: https://github.com/thespookytoad/nyc_csv_files
 
 Save datasets in file path: MyDrive → coding → Final Project → CSVs
+
+# Presentation
+Google slideshow including more information on this project: https://docs.google.com/presentation/d/1OODrlgu_HzkWevT60RsfTZcyt1nzv7eDooRGhsmgLBQ/edit?usp=sharing
