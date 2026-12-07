@@ -53,3 +53,5 @@ I ran into some issues trying to make the CSV files available when this is share
 ZIP file: https://drive.google.com/file/d/1-5zRw3--aCA08wGPY6hJ5y-AFmHT4Sug/view?usp=sharing
 
 Github link: https://github.com/thespookytoad/nyc_csv_files
+
+Save datasets in file path: MyDrive → coding → Final Project → CSVs
