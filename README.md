@@ -21,6 +21,13 @@ This file includes functions that read datasets and create data visualizations b
 * votes: Voter turnout by geo level, election, and year. Includes amount of people who voted, didn't vote, and were not eligible to vote.
 * attendance: New York City school attendance by borough, district, school, grade, and demographic. Includes total days, days present, days absent, and attendance percentage.
 
+**Sources**
+All datasets are from the NYC Open Data catalog and the Broadway League.
+
+https://data.cityofnewyork.us/browse?q=&sortBy=newest&utf8=&pageSize=20&page=1
+
+https://www.broadwayleague.com/research/statistics-broadway-nyc/
+
 # Visualizations
 * Bar graph
 * Box plot
